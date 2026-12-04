@@ -1,14 +1,10 @@
 # X Web Scraping
 A multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a list of accounts on X (formerly Twitter).
 
-## Links
-- [GitHub Repository](#)
-- [Live Demo](#)
+## Overview
+The example provided in main.py starts with unique login credentials for each user and starts a thread for each, allowing us to scrape their recent posts simultaneously. Once they are logged in, the bot waits at specified times to mimic human behavior and navigates to the given account page. From there, recent posts are saved to text files as shown below.
 
-
-[![X Web Scraping Screenshot](./assets/images/x_crawler.png)](./assets/images/x_crawler.png)
-
-
+![X Scraper Demo](./assets/demo.gif)
 
 ## Features
 - Selenium WebDriver to access X accounts with intelligent resource filtering to optimize network usage
