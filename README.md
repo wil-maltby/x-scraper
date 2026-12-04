@@ -1,7 +1,3 @@
-# X Post Aggregation for Activity Monitoring
-Multi-threaded web scraper that continuously collects recent posts from specified X accounts
-
-
 # X Web Scraping
 A multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a list of accounts on X (formerly Twitter).
 
