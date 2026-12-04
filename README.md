@@ -1,12 +1,15 @@
-# X Web Scraping
-A multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a list of accounts on X (formerly Twitter).
+# Scraping X (formerly Twitter)
+
+I read online about the difficulty of scraping X since Elon purchased it, so I decided to try it out. This repo consists of a multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a given list of accounts.
 
 ## Overview
-The example provided in main.py starts with unique login credentials for each user and starts a thread for each, allowing us to scrape their recent posts simultaneously. Once they are logged in, the bot waits at specified times to mimic human behavior. A proxy service is used so a barebones version of the account page is opened to limit data usage. From there, recent posts are saved to text files as shown below. In future iterations, they will be fed directly into a database.
+
+The example provided in main.py begins with unique login credentials for two bots. It starts a thread for each, allowing us to scrape recent posts from two accounts simultaneously. Once they are logged in, the bot waits at specified times to mimic human behavior. A proxy service is used so a barebones version of the account page is opened to limit data usage. From there, recent posts are. saved to text files as shown below. In future iterations, they will be fed directly into a database.
 
 ![X Scraper Demo](./assets/demo.gif)
 
-## Code 
+## Code
+
 The code begins by importing necessary libraries:
 
 - `BeautifulSoup4` for parsing HTML and extracting data
