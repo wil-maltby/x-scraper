@@ -1,0 +1,32 @@
+# Secrets and session state
+.env
+bots.csv
+cookies.json
+
+# Scrape output
+results/
+
+# ChromeDriver binary
+chromedriver-mac-x64/
+
+# Demo recordings
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# Editor and OS
+.vscode/
+.DS_Store
+*.log
