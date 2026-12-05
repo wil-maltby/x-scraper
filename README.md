@@ -16,7 +16,7 @@ I became interested in web scraping as a way of collecting training data. Eventu
 
 ## Overview
 
-The example provided in main.py begins with unique login credentials for two bots. It starts a thread for each, allowing us to scrape recent posts from two accounts simultaneously. Once they are logged in, the bot waits at specified times to mimic human behavior. A proxy service is used so a barebones version of the account page is opened to limit data usage. From there, recent posts are. saved to text files as shown below. In future iterations, they will be fed directly into a database.
+The example provided in main.py begins with unique login credentials for two bots. It starts a thread for each, allowing us to scrape recent posts from two accounts simultaneously. Once they are logged in, the bot waits at specified times to mimic human behavior. A proxy service is used so a barebones version of the account page is opened to limit data usage. From there, recent posts are saved to text files as shown below. In future iterations, they will be fed directly into a database.
 
 ![X Scraper Demo](./assets/demo.gif)
 
