@@ -1,6 +1,20 @@
 # Scraping X (formerly Twitter)
 
-I read online about the difficulty of scraping X since Elon purchased it, so I decided to try it out. This repo consists of a multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a given list of accounts.
+I became interested in web scraping as a way of collecting training data. Eventually, I decided to work on it as a standalone skill. I read online about the difficulty of scraping X since Elon purchased it, so I decided to try it out. The purpose of this was solely to develop the practice of web scraping, not to aggregate data from X. The repo consists of a multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a given list of accounts.
+
+## Disclaimer
+
+**Educational and portfolio purposes only.** This project was built to demonstrate software engineering and data-collection skills. It is not a commercial product, and it is not intended for large-scale data collection, redistribution, or any use that violates a platform's rules.
+
+**Not affiliated with X.** This project is independent. It is not affiliated with, endorsed by, or sponsored by X Corp. "X" and "Twitter" are trademarks of their respective owners.
+
+**Terms of Service and robots.txt.** X's `robots.txt` disallows automated crawling for generic user agents, and X's Terms of Service restrict automated access and scraping. Running this tool may violate those terms and could result in account suspension, IP blocking, or other consequences. You are solely responsible for reviewing and complying with X's current Terms of Service, Developer Agreement, and robots.txt, and with all applicable laws.
+
+**Use at your own risk.** This software is provided "as is," without warranty of any kind. The author is not liable for any damages, account actions, legal claims, or other consequences arising from its use or misuse.
+
+**Privacy and data.** Do not use this tool to collect, store, or share other people's personal data without a lawful basis and any required consent. Respect the privacy and content rights of the account owners. Do not commit credentials, cookies, or tokens to this repository.
+
+**Recommended alternative.** For any real-world use, use X's official API, which provides authorized access under defined rate limits and terms.
 
 ## Overview
 
