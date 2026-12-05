@@ -1,6 +1,6 @@
 # Scraping X (formerly Twitter)
 
-I became interested in web scraping as a way of collecting training data. Eventually, I decided to work on it as a standalone skill. I read online about the difficulty of scraping X since Elon purchased it, so I decided to try it out. The purpose of this was solely to develop the practice of web scraping, not to aggregate data from X. The repo consists of a multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a given list of accounts.
+I became interested in web scraping as a way of collecting training data. Eventually, I decided to work on it as a standalone skill. I read online about the difficulty of scraping X since Elon purchased it, so I decided to try it out. The purpose of this was solely to challenge my skills, not to aggregate data from X. The repo consists of a multi-threaded web scraper designed to avoid detection while efficiently collecting recent posts from a given list of accounts.
 
 ## Disclaimer
 
